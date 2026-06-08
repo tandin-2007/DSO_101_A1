@@ -79,9 +79,6 @@ yourdockerhub/fe-todo:02250392
 
 The project uses GitHub and Render for automatic deployment. When new code is pushed to GitHub, Render rebuilds and deploys the updated application.
 
-## Screenshots
-
-Add screenshots of the local app, Docker image build, Docker Hub images, Render deployment, and live application.
 
 ## Learning Outcome
 
